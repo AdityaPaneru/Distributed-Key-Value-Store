@@ -1,0 +1,49 @@
+# Build and CMake
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled binaries and objects
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+manager
+storage
+test_app
+test_client
+*.pb.cc
+*.pb.h
+*.grpc.pb.cc
+*.grpc.pb.h
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Local-only docs (do not push to GitHub)
+PROJECT_GUIDE.md
+PUSH_TO_GITHUB.md
+
+# PDF may contain old author names; keep local only for new repo
+doc/Project Report.pdf
